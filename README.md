@@ -1,31 +1,42 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Sahsahly — offline reminders and invoices" width="100%">
+  <img src="assets/banner.svg" alt="Sahsahly — offline reminders and purchase tracking" width="100%">
 </p>
 
-# Sahsahly | صحصحلى
+# Sahsahly
 
-صحصحلى تطبيق يعمل دون حساب أو اتصال بالإنترنت لمتابعة التذكيرات والفواتير ومواعيد انتهاء الضمان وفترة إرجاع المنتجات، مع تنبيهات محلية قبل المواعيد المهمة.
+Sahsahly is an offline-first reminder and purchase-management app. It helps people keep track of important dates, receipts, product return windows, and warranty deadlines without an account or internet connection.
 
-## Features
+## Key features
 
-- إنشاء تذكيرات بعناوين وتواريخ وأوقات وملاحظات.
-- تنظيم فواتير المشتريات ومعلوماتها.
-- متابعة مواعيد إرجاع المنتجات وانتهاء الضمان.
-- تنبيهات محلية قبل المواعيد المهمة.
-- حفظ البيانات محليًا والعمل دون حساب أو إنترنت.
-- تخصيص المظهر وإدارة الصور والملفات المحلية.
+- Create and manage personal reminders with dates, times, and notes.
+- Record receipts and purchase details.
+- Track product return periods and warranty deadlines.
+- Schedule notifications ahead of important dates.
+- Update notifications when receipts change and cancel them when receipts are deleted.
+- Store app data locally and use the app without registration.
+- Persist app preferences and theme settings.
+- Use the interface in Arabic or English.
+- Choose light or dark themes.
+- Handle local images and files.
+- Integrate native AdMob ads.
+- Published production release on Google Play.
 
-## Tech stack
+## Technologies
 
-- Flutter, Dart
-- Clean Architecture, MVVM concepts
-- BLoC / Cubit, GetIt
-- SQLite / sqflite, SharedPreferences
-- Local notifications and local file handling
+- Flutter and Dart
+- Clean Architecture and MVVM concepts
+- BLoC and Cubit
+- GetIt
+- SQLite / sqflite
+- SharedPreferences
+- Path Provider
+- Flutter Local Notifications
+- Timezone
+- Google Mobile Ads
 
-## Architecture notes
+## Architecture
 
-- Clean Architecture مع مفاهيم MVVM، وإدارة الحالة باستخدام BLoC / Cubit وحقن الاعتماديات عبر GetIt.
+Sahsahly uses Clean Architecture with MVVM concepts. BLoC/Cubit manages state, and GetIt provides dependency injection. SQLite/sqflite stores local data; SharedPreferences stores app preferences. Local notifications handle scheduled reminders.
 
 ## Get the app
 
@@ -34,9 +45,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/screenshot-1.png" width="32%" alt="لقطة من صحصحلى">
-  <img src="assets/screenshots/screenshot-2.jpg" width="32%" alt="لقطة من صحصحلى">
-  <img src="assets/screenshots/screenshot-3.jpg" width="32%" alt="لقطة من صحصحلى">
+  <img src="assets/screenshots/screenshot-1.png" width="32%" alt="Sahsahly reminders screen">
+  <img src="assets/screenshots/screenshot-2.jpg" width="32%" alt="Sahsahly purchase tracking screen">
+  <img src="assets/screenshots/screenshot-3.jpg" width="32%" alt="Sahsahly app screen">
 </p>
 
 The source code is private.

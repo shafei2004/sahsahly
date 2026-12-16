@@ -1,9 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sahsahly, offline reminders and invoices">
-  <rect width="1200" height="320" rx="18" fill="#16313F"/>
-  <path d="M0 278H160V236H330V278H480V214H630V155H770V208H910V132H1030V72H1200" fill="none" stroke="#21495A" stroke-width="3"/>
-  <rect x="870" y="54" width="174" height="202" rx="18" fill="none" stroke="#2F6F8F" stroke-width="5"/>
-  <path d="M870 103H1044M909 40V69M1005 40V69" stroke="#1FA58A" stroke-width="5" stroke-linecap="round"/>
-  <path d="M907 154L936 182L984 132" fill="none" stroke="#F2B134" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="64" y="132" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" fill="#EEF2F1">Sahsahly</text>
-  <text x="66" y="178" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#9FB8BF">Offline reminders and invoice tracking</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sahsahly — offline reminders and purchase tracking">
+  <style>
+    .eyebrow{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#F2B134}
+    .title{font:700 58px Georgia,'Times New Roman',serif;fill:#EEF2F1}
+    .sub{font:400 21px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#C1D0D0}
+    .tech{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
+  </style>
+  <rect width="1200" height="320" rx="22" fill="#102733"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#294A57" stroke-width="2"/>
+  <rect x="72" y="53" width="60" height="4" rx="2" fill="#F2B134"/>
+  <text class="eyebrow" x="72" y="91">Offline utility / 03 of 05</text>
+  <text class="title" x="72" y="157">Sahsahly</text>
+  <text class="sub" x="75" y="204">Reminders, receipts and warranty dates</text>
+  <text class="tech" x="75" y="265">Flutter / SQLite / Local notifications</text>
+  <rect x="748" y="34" width="396" height="252" rx="20" fill="#16313F" stroke="#315461" stroke-width="2"/>
+  <rect x="860" y="64" width="170" height="190" rx="18" fill="none" stroke="#416675" stroke-width="5"/>
+  <path d="M860 111H1030M901 52V77M989 52V77" stroke="#1FA58A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M889 143H986M889 169H957M889 195H972" stroke="#416675" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1003" cy="207" r="24" fill="#102733" stroke="#1FA58A" stroke-width="4"/>
+  <path d="M991 207L1000 216L1016 198" fill="none" stroke="#F2B134" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
