@@ -1,21 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sahsahly — offline reminders and purchase tracking">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Sahsahly — offline reminders and purchase tracking">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#38422B" stroke-width="1"/>
+    </pattern>
+  </defs>
   <style>
-    .eyebrow{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#F2B134}
-    .title{font:700 58px Georgia,'Times New Roman',serif;fill:#EEF2F1}
-    .sub{font:400 21px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#C1D0D0}
-    .tech{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
+    .title{font:700 66px Georgia,'Times New Roman',serif;fill:#F8FFE9}
+    .sub{font:400 21px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#D6E3C0}
+    .label{font:700 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#C5F36A;letter-spacing:1px}
+    .tech{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#BFC9A5}
   </style>
-  <rect width="1200" height="320" rx="22" fill="#102733"/>
-  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#294A57" stroke-width="2"/>
-  <rect x="72" y="53" width="60" height="4" rx="2" fill="#F2B134"/>
-  <text class="eyebrow" x="72" y="91">Offline utility / 03 of 05</text>
-  <text class="title" x="72" y="157">Sahsahly</text>
-  <text class="sub" x="75" y="204">Reminders, receipts and warranty dates</text>
-  <text class="tech" x="75" y="265">Flutter / SQLite / Local notifications</text>
-  <rect x="748" y="34" width="396" height="252" rx="20" fill="#16313F" stroke="#315461" stroke-width="2"/>
-  <rect x="860" y="64" width="170" height="190" rx="18" fill="none" stroke="#416675" stroke-width="5"/>
-  <path d="M860 111H1030M901 52V77M989 52V77" stroke="#1FA58A" stroke-width="5" stroke-linecap="round"/>
-  <path d="M889 143H986M889 169H957M889 195H972" stroke="#416675" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="1003" cy="207" r="24" fill="#102733" stroke="#1FA58A" stroke-width="4"/>
-  <path d="M991 207L1000 216L1016 198" fill="none" stroke="#F2B134" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="1200" height="360" rx="24" fill="#181D14"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" opacity=".7"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#465433" stroke-width="2"/>
+  <rect x="64" y="53" width="8" height="254" rx="4" fill="#C5F36A"/>
+  <text class="label" x="88" y="83">OFFLINE UTILITY / REMINDERS</text>
+  <text class="title" x="83" y="166">Sahsahly</text>
+  <text class="sub" x="88" y="212">Receipts, return windows and warranty dates in one place.</text>
+  <path d="M88 250H698" stroke="#465433" stroke-width="2"/>
+  <circle cx="88" cy="250" r="5" fill="#FFD166"/>
+  <text class="tech" x="104" y="283">Flutter / SQLite / Local notifications</text>
+  <rect x="761" y="35" width="386" height="290" rx="22" fill="#29301E" stroke="#55643A" stroke-width="2"/>
+  <rect x="784" y="58" width="340" height="244" rx="15" fill="#202719"/>
+  <rect x="862" y="81" width="174" height="201" rx="20" fill="#181D14" stroke="#C5F36A" stroke-width="5"/>
+  <path d="M862 130H1036M904 68V96M994 68V96" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M891 159H1003M891 188H974M891 217H991" stroke="#65734B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1010" cy="238" r="25" fill="#303B20" stroke="#64E8C5" stroke-width="4"/>
+  <path d="M997 238L1006 247L1024 228" fill="none" stroke="#C5F36A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="811" cy="79" r="8" fill="#FF8A61"/>
+  <rect x="1088" y="273" width="13" height="13" rx="3" fill="#B28CFF"/>
 </svg>
